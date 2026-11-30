@@ -45,7 +45,7 @@ extras listed further down.
 - **Nikon `.nev` video** shows as video with a picture and a capture date, and card import
   brings it in.
 - **E-books and comics** show a book icon and sort together, and Find files can look for them by
-  kind.
+  kind. There is no book reader built in yet.
 - **More commands for the command palette,** for Quick View video and Markdown. Bind them to keys in Settings → Keys.
 
 ## What it does
