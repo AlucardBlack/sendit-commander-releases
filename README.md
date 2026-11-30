@@ -19,8 +19,34 @@ each other, F5 copies, F6 moves, and you rarely touch the mouse. It also does a 
 old ones never did, mostly because I shoot a lot of photos and got tired of opening Lightroom
 just to throw away the blurry ones.
 
-There is a free edition and a paid one. Free has no time limit and no account. It is the whole
-file manager. The paid edition adds the extras listed further down.
+There is a free edition and a paid one. Free has no time limit and no account. It is a whole file
+manager: two panes, SFTP and FTP servers, folder sync and a terminal. The paid edition adds the
+extras listed further down.
+
+## New in 0.6.0
+
+- **SFTP, FTP, folder sync and the terminal are free now.** WebDAV, S3 and Google Drive stay in
+  the paid edition.
+- **A real duplicate finder window** (paid). Pick drives and folders, set a size and file types,
+  and watch the progress. Then tick the copies and move them to the Trash. One copy of each file
+  always stays, and nothing is deleted for good.
+- **Send to Telegram shows progress.** It runs in the transfers queue with a progress bar, Cancel
+  and Retry.
+- **Copy to a phone** shows one progress bar for the whole batch. If writing to the phone is off,
+  the app tells you which setting to turn on.
+- **Eject says why it failed.** On a Mac the message names the app that is using the drive. A tab
+  on an ejected drive goes back to its own base folder, not to your home folder.
+- **A tidier top bar.** The toolbar and the hidden-window chips now sit in the title bar, so the
+  file lists get more room. Toolbar buttons can be icons.
+- **Folder size in the status bar,** counted by itself on your own disks.
+- **A folder you cannot open no longer throws you out.** The pane stays where it was and tells
+  you why.
+- **Quick View** shows `.nfo` and `.diz` files with their DOS art, and reads longer text files.
+- **Nikon `.nev` video** shows as video with a picture and a capture date, and card import
+  brings it in.
+- **E-books and comics** show a book icon and sort together, and Find files can look for them by
+  kind.
+- **More commands for the command palette,** for Quick View video and Markdown. Bind them to keys in Settings → Keys.
 
 ## What it does
 
@@ -63,18 +89,21 @@ The app updates itself when you say so.
 | Find files by name and content | ✓ | ✓ |
 | Themes, toolbar, columns, keys, your own commands | ✓ | ✓ |
 | Updates | ✓ | ✓ |
-| Servers: SFTP, FTP, WebDAV, S3, Google Drive | | ✓ |
+| Servers: SFTP (macOS and Linux), FTP | ✓ | ✓ |
+| Servers: WebDAV, S3, Google Drive | | ✓ |
 | Android phones over USB | | ✓ |
-| Synchronize two folders | | ✓ |
+| Synchronize two folders | ✓ | ✓ |
 | Duplicate finder | | ✓ |
-| Terminal inside each pane | | ✓ |
+| Terminal inside each pane | ✓ | ✓ |
 | Compare two files side by side | | ✓ |
 | Photography mode | | ✓ |
-| Extra search: camera and lens filters, search inside archives, indexed search | | ✓ |
+| Extra search: camera and lens filters, search inside archives, indexed folders, plain-words search | | ✓ |
 | Send to Telegram | | ✓ |
+| Hardware controller, Steam Deck and controller link | | ✓ |
 
-On the free edition you can still see the paid features in the menus, and you can set up your
-servers. They just stop at the Connect button.
+On the free edition you can still see the paid features in the menus, and you can set up any
+server. WebDAV, S3 and Google Drive stop at the Connect button.
+
 
 ### Photography mode
 
