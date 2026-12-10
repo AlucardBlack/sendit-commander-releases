@@ -23,6 +23,28 @@ There is a free edition and a paid one. Free has no time limit and no account. I
 manager: two panes, SFTP and FTP servers, folder sync and a terminal. The paid edition adds the
 extras listed further down.
 
+## New in 0.7.0
+
+- **Send photos straight into DaVinci Resolve** (paid, Photography mode). With Resolve Studio
+  open, the files and folders you send land in the open project's Media Pool, on Mac and
+  Windows. Turn on Preferences → System → General → External scripting using: Local in Resolve.
+  Without it, the app falls back to the Workspace → Scripts menu, now on Windows too.
+- **Delete shows progress.** The Delete dialog has a progress bar and names each item as it
+  goes, so a big delete no longer looks frozen. On Windows, deleting a folder for good fills the
+  bar file by file.
+- **Turn off the blur behind popups.** Settings → Appearance → "Blur panes behind popups", or the
+  "Blur panes" box in the Copy/Move and New folder dialogs. Off, the panes stay readable while
+  you type a name or a destination.
+- **Transfers wait their turn per drive.** Two copies to or from the same drive no longer run at
+  once and slow each other down. Copies between different drives, servers or shares still run
+  side by side. Hover a job in the Transfers panel to read its whole path.
+- **Network shares (SMB) are safer.** Viewing RAW photos or HEIC thumbnails on a share can no
+  longer freeze the whole app until a restart. NEF thumbnails there load much faster, and
+  ratings and picks on a share work on a Mac.
+- **Ratings land in the right order.** A slow rating on a share no longer undoes a newer one.
+  Clearing the stars on a JPEG now sticks, also when the rating came from an old `.xmp` file.
+- **Cleaner RAW at 100%.** No more red and green colour speckle when you zoom in on a RAW.
+
 ## New in 0.6.0
 
 - **SFTP, FTP, folder sync and the terminal are free now.** WebDAV, S3 and Google Drive stay in
